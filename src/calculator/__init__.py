@@ -9,7 +9,5 @@ except ImportError:
 
 # import 'main()' function from 'driver.py'
 from .driver import main
-
-
 # restrict exports including non-underscored names
 __all__ = ["Calculator"]
